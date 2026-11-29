@@ -305,8 +305,8 @@ label.workspace { padding: 0; border: 0; background: none; }
 .demo-banner-links { display: flex; gap: 18px; }
 .demo-banner a { text-decoration: underline; text-underline-offset: 3px; }
 /* Standalone links get a usable hit area: 24px everywhere, 44px on touch screens. */
-.demo-banner a, .strip-more, .strip-main, a.link { display: inline-flex; align-items: center; min-height: 24px; }
-@media (pointer: coarse) { .demo-banner a, .strip-more, a.link { min-height: 44px; } }
+a.back-link, .demo-banner a, .strip-more, .strip-main, a.link { display: inline-flex; align-items: center; min-height: 24px; }
+@media (pointer: coarse) { a.back-link, .demo-banner a, .strip-more, a.link { min-height: 44px; } }
 /* Touch: make the webhook event checkboxes easy to hit. */
 @media (pointer: coarse) {
   .check { min-height: 44px; }
@@ -676,6 +676,7 @@ label.workspace { padding: 0; border: 0; background: none; }
   .dep-map > li { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .details > div { grid-template-columns: 100px minmax(0, 1fr); }
   .member { flex-wrap: wrap; }
+  .member-main { flex: 1 1 160px; }
   .member .compact-select { width: auto; margin-left: 44px; }
   .secret-line { flex-direction: column; align-items: stretch; }
   .toasts { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); }
